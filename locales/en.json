@@ -23,7 +23,10 @@
     "connectivityReachable": "Reachable · HTTP {status}",
     "connectivityUnreachable": "No response",
     "connectivityTimedOut": "Timed out",
-    "connectivityPermissionMissing": "Grant site access in Settings → More"
+    "connectivityPermissionMissing": "Grant site access in Settings → More",
+    "copyAllBtn": "Copy All",
+    "copyAllBtnTitle": "Copy all links, one per line",
+    "statusCopyAllFail": "Copy failed"
   },
   "settings": {
     "brandText": "LinkFlow · Rule Settings",

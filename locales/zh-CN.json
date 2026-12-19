@@ -23,7 +23,10 @@
     "connectivityReachable": "有效 · HTTP {status}",
     "connectivityUnreachable": "无响应",
     "connectivityTimedOut": "连接超时",
-    "connectivityPermissionMissing": "请在“设置 → 更多”中授予网站访问权限"
+    "connectivityPermissionMissing": "请在“设置 → 更多”中授予网站访问权限",
+    "copyAllBtn": "一键复制",
+    "copyAllBtnTitle": "复制全部链接，每行一个",
+    "statusCopyAllFail": "复制失败"
   },
   "settings": {
     "brandText": "清链助手 · 规则设置",

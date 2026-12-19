@@ -10,6 +10,7 @@
   const linksContainer = document.getElementById('linksContainer');
   const resultCount = document.getElementById('resultCount');
   const status = document.getElementById('status');
+  const copyAllBtn = document.getElementById('copyAllBtn');
   const POPUP_STATE_KEY = 'linkflow.popupState';
   const SESSION_MARKER_KEY = 'linkflow.popupSessionStarted';
   const HISTORY_SETTINGS_KEY = 'linkflow.historySettings';
@@ -124,11 +125,24 @@
     }
   });
 
+  // 一键复制所有提取到的链接（每行一个）
+  copyAllBtn.addEventListener('click', async () => {
+    const urls = popupState.links.map(link => link.url).filter(Boolean);
+    if (urls.length === 0) return;
+    try {
+      await navigator.clipboard.writeText(urls.join('\n'));
+      showStatus(I18N.t('popup.statusCopied'));
+    } catch (err) {
+      showStatus(I18N.t('popup.statusCopyAllFail'));
+    }
+  });
+
   if (contextMenuSelection) extractBtn.click();
 
   function renderLinks(links, connectivityEnabled) {
     linksContainer.textContent = '';
     resultCount.textContent = I18N.t('popup.resultCount', { count: links.length });
+    copyAllBtn.hidden = links.length === 0;
     const connectivityBadges = [];
     links.forEach(link => {
       const url = link.url;
@@ -490,6 +504,7 @@
 
   function renderEmpty(message) {
     resultCount.textContent = I18N.t('popup.resultPrefix');
+    copyAllBtn.hidden = true;
     const emptyBox = document.createElement('div');
     emptyBox.className = 'empty-box';
     emptyBox.textContent = message;

@@ -11,7 +11,10 @@
       "connectivityReachable": "يمكن الوصول · HTTP {status}",
       "connectivityUnreachable": "لا توجد استجابة",
       "connectivityTimedOut": "انتهت مهلة الاتصال",
-      "connectivityPermissionMissing": "امنح إذن الوصول للمواقع من الإعدادات ← المزيد"
+      "connectivityPermissionMissing": "امنح إذن الوصول للمواقع من الإعدادات ← المزيد",
+      "copyAllBtn": "نسخ الكل",
+      "copyAllBtnTitle": "نسخ جميع الروابط، رابط واحد في كل سطر",
+      "statusCopyAllFail": "فشل النسخ"
     },
     "settings": {
       "defaultRuleSection": "التعبير الافتراضي",
@@ -107,7 +110,10 @@
       "connectivityReachable": "Erreichbar · HTTP {status}",
       "connectivityUnreachable": "Keine Antwort",
       "connectivityTimedOut": "Zeitüberschreitung",
-      "connectivityPermissionMissing": "Websitezugriff unter Einstellungen → Mehr erlauben"
+      "connectivityPermissionMissing": "Websitezugriff unter Einstellungen → Mehr erlauben",
+      "copyAllBtn": "Alle kopieren",
+      "copyAllBtnTitle": "Alle Links kopieren, einer pro Zeile",
+      "statusCopyAllFail": "Kopieren fehlgeschlagen"
     },
     "settings": {
       "defaultRuleSection": "Standardausdruck",
@@ -203,7 +209,10 @@
       "connectivityReachable": "Accesible · HTTP {status}",
       "connectivityUnreachable": "Sin respuesta",
       "connectivityTimedOut": "Tiempo de espera agotado",
-      "connectivityPermissionMissing": "Concede acceso a sitios en Ajustes → Más"
+      "connectivityPermissionMissing": "Concede acceso a sitios en Ajustes → Más",
+      "copyAllBtn": "Copiar todo",
+      "copyAllBtnTitle": "Copiar todos los enlaces, uno por línea",
+      "statusCopyAllFail": "No se pudo copiar"
     },
     "settings": {
       "defaultRuleSection": "Expresión predeterminada",
@@ -299,7 +308,10 @@
       "connectivityReachable": "Accessible · HTTP {status}",
       "connectivityUnreachable": "Aucune réponse",
       "connectivityTimedOut": "Délai dépassé",
-      "connectivityPermissionMissing": "Autorisez l’accès aux sites dans Paramètres → Plus"
+      "connectivityPermissionMissing": "Autorisez l’accès aux sites dans Paramètres → Plus",
+      "copyAllBtn": "Tout copier",
+      "copyAllBtnTitle": "Copier tous les liens, un par ligne",
+      "statusCopyAllFail": "Échec de la copie"
     },
     "settings": {
       "defaultRuleSection": "Expression par défaut",
@@ -395,7 +407,10 @@
       "connectivityReachable": "पहुंच योग्य · HTTP {status}",
       "connectivityUnreachable": "कोई जवाब नहीं",
       "connectivityTimedOut": "समय समाप्त",
-      "connectivityPermissionMissing": "सेटिंग → अधिक में साइट एक्सेस दें"
+      "connectivityPermissionMissing": "सेटिंग → अधिक में साइट एक्सेस दें",
+      "copyAllBtn": "सभी कॉपी करें",
+      "copyAllBtnTitle": "सभी लिंक कॉपी करें, प्रति पंक्ति एक",
+      "statusCopyAllFail": "कॉपी विफल"
     },
     "settings": {
       "defaultRuleSection": "डिफ़ॉल्ट एक्सप्रेशन",
@@ -491,7 +506,10 @@
       "connectivityReachable": "Raggiungibile · HTTP {status}",
       "connectivityUnreachable": "Nessuna risposta",
       "connectivityTimedOut": "Tempo scaduto",
-      "connectivityPermissionMissing": "Concedi l’accesso ai siti in Impostazioni → Altro"
+      "connectivityPermissionMissing": "Concedi l’accesso ai siti in Impostazioni → Altro",
+      "copyAllBtn": "Copia tutto",
+      "copyAllBtnTitle": "Copia tutti i link, uno per riga",
+      "statusCopyAllFail": "Copia non riuscita"
     },
     "settings": {
       "defaultRuleSection": "Espressione predefinita",
@@ -581,7 +599,10 @@
       "connectivityReachable": "接続可能 · HTTP {status}",
       "connectivityUnreachable": "応答なし",
       "connectivityTimedOut": "タイムアウト",
-      "connectivityPermissionMissing": "設定 → その他でサイトへのアクセスを許可してください"
+      "connectivityPermissionMissing": "設定 → その他でサイトへのアクセスを許可してください",
+      "copyAllBtn": "一括コピー",
+      "copyAllBtnTitle": "すべてのリンクをコピー（1行に1件）",
+      "statusCopyAllFail": "コピーに失敗しました"
     },
     "settings": {
       "defaultRuleSection": "デフォルトの式",
@@ -662,7 +683,10 @@
       "connectivityReachable": "연결 가능 · HTTP {status}",
       "connectivityUnreachable": "응답 없음",
       "connectivityTimedOut": "시간 초과",
-      "connectivityPermissionMissing": "설정 → 더보기에서 사이트 접근을 허용하세요"
+      "connectivityPermissionMissing": "설정 → 더보기에서 사이트 접근을 허용하세요",
+      "copyAllBtn": "모두 복사",
+      "copyAllBtnTitle": "모든 링크를 한 줄에 하나씩 복사",
+      "statusCopyAllFail": "복사하지 못했습니다"
     },
     "settings": {
       "defaultRuleSection": "기본 표현식",
@@ -758,7 +782,10 @@
       "connectivityReachable": "Bereikbaar · HTTP {status}",
       "connectivityUnreachable": "Geen antwoord",
       "connectivityTimedOut": "Time-out",
-      "connectivityPermissionMissing": "Geef sitetoegang via Instellingen → Meer"
+      "connectivityPermissionMissing": "Geef sitetoegang via Instellingen → Meer",
+      "copyAllBtn": "Alles kopiëren",
+      "copyAllBtnTitle": "Alle links kopiëren, één per regel",
+      "statusCopyAllFail": "Kopiëren mislukt"
     },
     "settings": {
       "defaultRuleSection": "Standaardexpressie",
@@ -854,7 +881,10 @@
       "connectivityReachable": "Acessível · HTTP {status}",
       "connectivityUnreachable": "Sem resposta",
       "connectivityTimedOut": "Tempo esgotado",
-      "connectivityPermissionMissing": "Permita o acesso a sites em Configurações → Mais"
+      "connectivityPermissionMissing": "Permita o acesso a sites em Configurações → Mais",
+      "copyAllBtn": "Copiar tudo",
+      "copyAllBtnTitle": "Copiar todos os links, um por linha",
+      "statusCopyAllFail": "Falha ao copiar"
     },
     "settings": {
       "defaultRuleSection": "Expressão padrão",
@@ -950,7 +980,10 @@
       "connectivityReachable": "Доступен · HTTP {status}",
       "connectivityUnreachable": "Нет ответа",
       "connectivityTimedOut": "Время ожидания истекло",
-      "connectivityPermissionMissing": "Разрешите доступ к сайтам в разделе «Настройки → Ещё»"
+      "connectivityPermissionMissing": "Разрешите доступ к сайтам в разделе «Настройки → Ещё»",
+      "copyAllBtn": "Копировать все",
+      "copyAllBtnTitle": "Копировать все ссылки, по одной в строке",
+      "statusCopyAllFail": "Не удалось скопировать"
     },
     "settings": {
       "defaultRuleSection": "Выражение по умолчанию",
@@ -1046,7 +1079,10 @@
       "connectivityReachable": "Erişilebilir · HTTP {status}",
       "connectivityUnreachable": "Yanıt yok",
       "connectivityTimedOut": "Zaman aşımı",
-      "connectivityPermissionMissing": "Ayarlar → Daha fazla bölümünden site erişimine izin verin"
+      "connectivityPermissionMissing": "Ayarlar → Daha fazla bölümünden site erişimine izin verin",
+      "copyAllBtn": "Tümünü kopyala",
+      "copyAllBtnTitle": "Tüm bağlantıları her satıra bir tane olacak şekilde kopyala",
+      "statusCopyAllFail": "Kopyalanamadı"
     },
     "settings": {
       "defaultRuleSection": "Varsayılan ifade",
@@ -1142,7 +1178,10 @@
       "connectivityReachable": "有效 · HTTP {status}",
       "connectivityUnreachable": "沒有回應",
       "connectivityTimedOut": "連線逾時",
-      "connectivityPermissionMissing": "請在「設定 → 更多」授予網站存取權限"
+      "connectivityPermissionMissing": "請在「設定 → 更多」授予網站存取權限",
+      "copyAllBtn": "一鍵複製",
+      "copyAllBtnTitle": "複製全部連結，每行一個",
+      "statusCopyAllFail": "複製失敗"
     },
     "settings": {
       "defaultRuleSection": "預設表示式",

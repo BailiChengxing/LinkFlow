@@ -152,7 +152,38 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
+      gap: 8px;
       font-weight: 500;
+    }
+
+    .result-title-actions {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+
+    .copy-all-btn {
+      background-color: #e8f0fe;
+      color: #1a73e8;
+      border: 1px solid #d2e3fc;
+      border-radius: 6px;
+      padding: 3px 8px;
+      font-size: 11px;
+      cursor: pointer;
+      font-weight: 500;
+      line-height: 1.2;
+      transition: background-color 0.2s, color 0.2s;
+      white-space: nowrap;
+    }
+
+    .copy-all-btn:hover {
+      background-color: #1a73e8;
+      color: #ffffff;
+    }
+
+    .copy-all-btn[hidden] {
+      display: none;
     }
 
     .status {
@@ -298,6 +329,18 @@
         color: #b6bbc6;
       }
 
+      html[data-theme="dark"] .copy-all-btn {
+        border-color: #3b4a66;
+        background: #263246;
+        color: #a9c7ff;
+      }
+
+      html[data-theme="dark"] .copy-all-btn:hover {
+        border-color: #526b91;
+        background: #1a73e8;
+        color: #ffffff;
+      }
+
       html[data-theme="dark"] .links-container::-webkit-scrollbar-thumb {
         background: #505662;
       }
@@ -375,7 +418,10 @@
     <div class="result-section">
       <div class="result-title">
         <span id="resultCount" data-i18n="popup.resultPrefix">提取结果：</span>
-        <span id="status" class="status"></span>
+        <span class="result-title-actions">
+          <span id="status" class="status"></span>
+          <button id="copyAllBtn" class="copy-all-btn" type="button" data-i18n-title="popup.copyAllBtnTitle" data-i18n="popup.copyAllBtn" hidden>一键复制</button>
+        </span>
       </div>
       <div id="linksContainer" class="links-container">
         <div style="font-size: 12px; color: #70757a;" data-i18n="popup.emptyWaiting">等待提取...</div>
